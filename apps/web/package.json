@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@alphafolio/protocol": "workspace:*",
-    "@capacitor/core": "8.5.2"
+    "@capacitor/core": "9.0.0"
   },
   "devDependencies": {
     "@base-ui/react": "^1.8.0",
